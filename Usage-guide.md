@@ -42,7 +42,7 @@ You can create new units. These units will appear in green until saved. But ther
 
 ![teacher07.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher07.gif)
 
-If you double click on a unit, you will enter in a unit, where you can manage its content.
+If you double click on a unit, you will enter in it, and you can manage its content.
 
 ### Cards
 
