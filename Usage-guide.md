@@ -22,21 +22,25 @@ Here you can see the hierarchy of units. You can search and focus one or more un
 
 ![teacher02.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher02.gif)
 
-If you right click on a unit, you can see a menu with different options. You can edit its name, delete it and add new relationships.
+You can choose the level of parents and children of the focused units that you want to show.
 
 ![teacher03.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher03.gif)
 
-To add a new relation, you must select the type of relationship you want and then click on the unit you want to relate it to.
+If you right click on a unit, you can see a menu with different options. You can edit its name, delete it and add new relationships.
 
 ![teacher04.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher04.gif)
 
-Also you can edit relationships.
+To add a new relation, you must select the type of relationship you want and then click on the unit you want to relate it to.
 
 ![teacher05.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher05.gif)
 
-You can create new units. These units will appear in green until saved. But there cannot be repeated names in the same context, if there are name conflicts that does not allow saving, the conflicting units will appear in red.
+Also you can edit relationships.
 
 ![teacher06.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher06.gif)
+
+You can create new units. These units will appear in green until saved. But there cannot be repeated names in the same context, if there are name conflicts that does not allow saving, the conflicting units will appear in red.
+
+![teacher07.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher07.gif)
 
 If you double click on a unit, you will enter in a unit, where you can manage its content.
 
