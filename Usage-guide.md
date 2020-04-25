@@ -1,6 +1,6 @@
 # Login
 
-There are two types of users, for teachers (with edit permissions), and studendents.
+There are two types of users, for teachers (with edit permissions), and students.
 
 ![login.PNG](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/login.PNG)
 
