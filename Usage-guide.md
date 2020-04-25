@@ -60,7 +60,7 @@ By default, the content of the cards is expanded, you can hide it to see only th
 
 ![teacher10.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher10.gif)
 
-Cards are ordered, you can change this order
+Cards are ordered, you can change this order.
 
 ![teacher11.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher11.gif)
 
