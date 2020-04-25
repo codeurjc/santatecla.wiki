@@ -44,7 +44,58 @@ You can create new units. These units will appear in green until saved. But ther
 
 If you double click on a unit, you will enter in it, and you can manage its content.
 
+<br/>
+
 ### Cards
+
+Here you can create content in the form of cards. To edit it is in AsciiDoc format, and also you can see the preview.
+
+![teacher08.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher08.gif)
+
+Inside a card, in addition to text, you can insert an image.
+
+![teacher09.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher09.gif)
+
+By default, the content of the cards is expanded, you can hide it to see only the title.
+
+![teacher10.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher10.gif)
+
+Cards are ordered, you can change this order
+
+![teacher11.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher11.gif)
+
+<br/>
+
+### Exercises
+
+
+
+
+<br/>
+
+### Lessons
+
+
+
+
+<br/>
+
+### Itineraries
+
+
+
+
+<br/>
+
+### Courses
+
+
+
+
+<br/>
+
+### Progress
+
 
 
 
