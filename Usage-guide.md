@@ -115,9 +115,24 @@ Also, in order to avoid mistakes, whenever a name of unit, slide, or lesson is e
 <br/>
 
 ### Itineraries
+An itinerary contains a group of lessons or other itineraries recursively. It has a tree shape.
 
+The itinerary belongs to an unit. In the unit menu, you can choose itineraries and see which ones are inside the unit.
+In the itinerary menu you can delete an itinerary or add a new one.
 
+![teacher19.PNG](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher19.png)
 
+When you open an itinerary you can see the itinerary shape and open his nodes.
+
+![teacher20.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher20.gif)
+
+You can delete the nodes inside the tree, no matter its an itinerary or a lesson.
+
+![teacher21.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher21.gif)
+
+You can add new nodes, this node can be an itinerary or a lesson. In order to avoid recursive mistakes, its not allowed to add a parent itinerary inside a child one. If the user tries to add that, a message will shown.
+
+![teacher22.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher22.gif)
 
 <br/>
 
