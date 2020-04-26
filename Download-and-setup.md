@@ -66,8 +66,10 @@ You need to download the code. It will build all the code you have downloaded.
 
 - Download the code
 
-- Go to `docker` directory (in the root of the project) and execute the script `run.ps1`. It will build both projects (front and back) and execute the complete app (this process can take a few minutes)
+- Go to `docker` directory (in the root of the project)
 
-The app will run in http://localhost
+- Execute the script `run.ps1`
+
+It will build both projects (front and back) and execute the complete app (this process can take a few minutes). The app will run in http://localhost
 
 <br/>
