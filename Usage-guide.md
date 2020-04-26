@@ -94,9 +94,6 @@ Cards are sorted, you can change the order.
 
 <br/>
 
-### Progress
-
-
 
 
 <br/>
