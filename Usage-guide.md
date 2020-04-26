@@ -74,8 +74,42 @@ Cards are sorted, you can change the order.
 <br/>
 
 ### Lessons
+A lesson contains a group of slides and its written with AsciiDoc format.
 
+The lesson belongs to an unit. In the unit menu, you can choose lessons and see which ones are inside the unit.
+In the lesson menu you can delete a lesson or add a new one.
 
+![teacher12.PNG](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher12.png)
+
+When you choose a lesson you start editting it. On the left pannel the raw AsciiDoc text is shown, on the left pannel you can see the preview. This preview is the way a student sees the lesson.
+
+![teacher13.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher13.gif)
+
+There are some elements that has been added to AsciiDoc in order to make the lesson way more editable.
+The first thing you see in the lesson is "==" followed by the name of the lesson.
+Next step is editting each slide, that slide starts with "===" followed by the name of the slide. The slide is closed with "//"
+
+![teacher18.PNG](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher18.png)
+
+Appart from text, you can add cards from other unit, slides from other lesson, exercises and images.
+To add a card you add "insert.card/{Name of the unit the card is in}/{Name of the card} or you can choose it with the tool in the tool menu.
+
+![teacher14.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher14.gif)
+
+To add a slide you add "insert.slide/{Name of the unit the lesson with the slide is in}/{Name of the lesson the slide is in}/{Name of the slide} or you can choose it with the tool in the tool menu.
+
+![teacher15.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher15.gif)
+
+To add an exercise you can use the tool in the tool menu.
+
+![teacher16.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher16.gif)
+
+To add an image you can use the tool in the tool menu.
+
+![teacher17.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher17.gif)
+
+Everytime you choose an element from the tool, the insert will be copied to clipboard and added to the lesson.
+Also, in order to avoid mistakes, whenever a name of unit, slide, or lesson is edited, the lesson with the insert will be updated with the new name too.
 
 
 <br/>
