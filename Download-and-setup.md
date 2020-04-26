@@ -40,7 +40,7 @@ services:
       SPRING_DATASOURCE_PASSWORD: santaTecla1234
 ```
 
-- Open a terminal and (being in the same directory of the docker-compose.yml) execute the command:
+- Open a terminal and (in the same directory you've created the docker-compose.yml) execute the command:
 
 ```
 docker-compose up
