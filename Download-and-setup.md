@@ -2,7 +2,7 @@ There are two alternatives to execute the app:
 
 ## Alternative 1
 
-You don't need to download the code. It will pull the last version of the app available in our DockerHub repository (this version correspond to version of master branch of this repository, it is the last stable version).
+You don't need to download the code. It will pull the last version of the app available in our DockerHub repository (this version correspond to version of master branch of this repository, it is the last stable version of the app).
 
 ### Requirements
 
