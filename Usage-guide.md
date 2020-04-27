@@ -67,9 +67,42 @@ Cards are sorted, you can change the order.
 <br/>
 
 ### Exercises
+There are three types of exercises: Definition, test and list.
+* The definition exercise is an open question that the student has to answer.
+* The test exercise is a question with some options to answer. The student has to choose just one from the options.
+* The list exercise is a question with options to answer. Unlike the test, the student can choose more than one option.
 
+The exercise belongs to an unit. When you choose exercises on the unit menu, you can see a list of the exercises inside the unit.
 
+![teacher28.PNG](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher28.png)
 
+In this screen you can create new exercises.
+First, in this example a new definition exercise is created. To create the exercise you need to insert the question itself.
+
+![teacher29.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher29.gif)
+
+In this example a test exercise is created. To create this exercise you need to insert the question and the answer options. These options can be marked as correct and deleted. Just one of the answers can be correct.
+
+![teacher31.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher31.gif)
+
+Finally, in this example a list exercise is created. To create this exercise you need to insert the question and the answer options. These options can be marked as correct and deleted. Unlike the test question, more than one answer can be marked as correct.
+
+![teacher30.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher30.gif)
+
+In this screen you can delete questions and edit them too.
+When you choose an exercise you will be redirected to a new screen with different information according to the question type.
+
+If you choose a definition exercise the screen shows a chart with information about the student answers (correct, wrong and uncorrected answers). Here you can correct the uncorrected answers too and watch a history of the corrected ones.
+
+![teacher30.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher30.gif)
+
+If you choose a list exercise, the screen shows a chart with correct/wrong answers and another chart with the most chosen wrong answers. Also, if the question is getting to many wrong answers, a warning message will be shown.
+
+![teacher31.PNG](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher31.PNG)
+
+Finally, if you choose a test exercise, the screen shows a chart with correct/wrong answers and another chart with the most chosen wrong answers. Also, if the question is getting to many wrong answers, a warning message will be shown.
+
+![teacher32.PNG](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher32.PNG)
 
 <br/>
 
