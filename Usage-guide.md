@@ -98,11 +98,11 @@ If you choose a definition exercise the screen shows a chart with information ab
 
 If you choose a list exercise, the screen shows a chart with correct/wrong answers and another chart with the most chosen wrong answers. Also, if the question is getting to many wrong answers, a warning message will be shown.
 
-![teacher33.PNG](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher33.PNG)
+![teacher33.PNG](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher33.png)
 
 Finally, if you choose a test exercise, the screen shows a chart with correct/wrong answers and another chart with the most chosen wrong answers. Also, if the question is getting to many wrong answers, a warning message will be shown.
 
-![teacher34.PNG](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher34.PNG)
+![teacher34.PNG](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher34.png)
 
 <br/>
 
