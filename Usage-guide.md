@@ -94,15 +94,15 @@ When you choose an exercise you will be redirected to a new screen with differen
 
 If you choose a definition exercise the screen shows a chart with information about the student answers (correct, wrong and uncorrected answers). Here you can correct the uncorrected answers too and watch a history of the corrected ones.
 
-![teacher30.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher30.gif)
+![teacher32.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher32.gif)
 
 If you choose a list exercise, the screen shows a chart with correct/wrong answers and another chart with the most chosen wrong answers. Also, if the question is getting to many wrong answers, a warning message will be shown.
 
-![teacher31.PNG](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher31.PNG)
+![teacher33.PNG](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher33.PNG)
 
 Finally, if you choose a test exercise, the screen shows a chart with correct/wrong answers and another chart with the most chosen wrong answers. Also, if the question is getting to many wrong answers, a warning message will be shown.
 
-![teacher32.PNG](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher32.PNG)
+![teacher34.PNG](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher34.PNG)
 
 <br/>
 
