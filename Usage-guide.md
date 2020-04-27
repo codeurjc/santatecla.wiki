@@ -170,7 +170,34 @@ The other option in the course menu is the class progress. In this screen the te
 # Student mode
 
 ### Home
+The student home shows the courses the student is in.
 
+![student01.PNG](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/student01.png)
+
+### Course
+When the student access a course, he can see a index itinerary on the right, where he can choose the lesson he wants to study; and the itinerary that will allow him to access the desired lesson.
+
+![student02.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/student02.gif)
+
+### Lessons
+When the student starts a lesson, he will see a group of slides to study.
+
+![student03.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/student03.gif)
+
+### Exercises
+The lesson also contains exercises. When the student opens the question menu, he can see the exercises that are into the lesson and he can solve them.
+
+First, here is an example of a definition question. The student solves it and awaits for the teacher to correct it.
+
+![student04.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/student04.gif)
+
+Second, a list question. The student chooses the answers that are correct and drags them. These exercises will be auto-corrected.
+
+![student05.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/student05.gif)
+
+Finally, the test question. In the test question the student will choose just one answer and, like list questions, will be autocorrected.
+
+![student06.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/student06.gif)
 
 
 
