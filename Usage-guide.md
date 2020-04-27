@@ -137,9 +137,27 @@ You can add new nodes, this node can be an itinerary or a lesson. In order to av
 <br/>
 
 ### Courses
+A course contains an itinerary and a group of students. The course also contains a progress study of the itinerary and the student alone.
 
+The course tab contains a list of the courses that were made by the teacher logged.
 
+![teacher23.PNG](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher23.png)
 
+A new course can be created in this screen too. To create a new course you must give a name, a description and the itinerary that will be teached in the course. Then, when the course has been created, an URL is copied to the clipboard so the teacher gives that URL to the students. When the student uses that URL, he can start to study the course.
+
+![teacher24.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher24.gif)
+
+When you access the course you can see the tree of the itinerary and a list of students, in this screen you can add new students too. When you add a new student the URL will be copied so the teacher can give it to the new student.
+
+![teacher25.PNG](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher25.png)
+
+In the course menu, if you choose the itinerary progress you will se a tree-table with info of each node of the itinerary with questions. In the table you can analyze the realization of the students and the average grade of each of the nodes. Also, there is a chart with the average grade of the main itinerary child nodes.
+
+![teacher26.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher26.gif)
+
+The other option in the course menu is the class progress. In this screen the teacher can see the realization and average grade of each student and a chart of the grades groupped. You can search in the student table.
+
+![teacher27.gif](https://github.com/codeurjc/santatecla/blob/feature/documentation/resources/teacher27.gif)
 
 <br/>
 
