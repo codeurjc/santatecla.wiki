@@ -1,0 +1,1 @@
+![dbModel.png](https://github.com/codeurjc/santatecla/blob/master/resources/DBModel6.png)
